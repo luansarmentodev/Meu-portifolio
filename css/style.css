@@ -1,5 +1,4 @@
 
-
 body {
     background-color: #080B08;
 }
@@ -43,15 +42,19 @@ p {
     flex-direction: row;
     justify-content: center;
     margin-top: 16%;
+    margin-left: 40px;
 }
 .sobre-mim {
     display: flex;
     flex-direction: column;
 }
-.pokemon {
-    width: 500px;
-    height: 500px;
+
+.pokemon{
+    width: 400px;
+    height: 450px;
 }
+
+
 .logo-github {
     width: 30px;
     height: 30px;
