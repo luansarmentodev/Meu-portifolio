@@ -32,10 +32,27 @@ header {
 h1 {
     color: #F5F5F5;
 }
+p {
+    color: #B9C9BD;
+}
 .nome {
     color: #8BEB32;
 }
 .container {
     display: flex;
+    flex-direction: row;
     justify-content: center;
+    margin-top: 16%;
+}
+.sobre-mim {
+    display: flex;
+    flex-direction: column;
+}
+.pokemon {
+    width: 500px;
+    height: 500px;
+}
+.logo-github {
+    width: 30px;
+    height: 30px;
 }
