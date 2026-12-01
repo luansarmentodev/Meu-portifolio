@@ -43,6 +43,8 @@ p {
     justify-content: center;
     margin-top: 16%;
     margin-left: 40px;
+
+    
 }
 .sobre-mim {
     display: flex;
@@ -59,3 +61,20 @@ p {
     width: 30px;
     height: 30px;
 }
+.foto-luan {
+   width: 500px;
+   height: 500px;
+   border-radius: 50%;
+   border: 3px solid #B5F542;
+}
+
+.container-sm {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+.card{
+    background-color: #101510;
+}
+
+
