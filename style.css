@@ -1,0 +1,82 @@
+
+body {
+    background-color: #080B08;
+}
+
+header {
+    background-color: #101510;
+}
+.nav-link {
+    color: #F5F5F5;
+}
+.nav-link:hover {
+    color: #8BEB32
+}
+.navbar-nav .nav-link.active {
+    color: #8BEB32;
+}
+.navbar-brand {
+    color: #F5F5F5;
+}
+.navbar-nav .nav-link:focus{
+    color: #8BEB32;
+}
+.navbar-brand:hover {
+    color: #8BEB32;
+}
+
+.navbar-brand:focus {
+    color: #8BEB32;
+}
+h1 {
+    color: #F5F5F5;
+}
+p {
+    color: #B9C9BD;
+}
+.nome {
+    color: #8BEB32;
+}
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 90vh;
+}
+
+.foto-luan {
+    align-items: flex-start;
+}
+
+.sobre-mim {
+    display: flex;
+    flex-direction: column;
+}
+
+.pokemon{
+    width: 400px;
+    height: 450px;
+}
+
+
+.logo-github {
+    width: 30px;
+    height: 30px;
+}
+.foto-luan {
+   width: 500px;
+   height: 500px;
+   border-radius: 50%;
+   border: 3px solid #B5F542;
+}
+
+
+
+.card{
+    background-color: #101510;
+    color: #F5F5F5;
+    
+}
+
+
+
