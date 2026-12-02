@@ -70,13 +70,13 @@ p {
    border: 3px solid #B5F542;
 }
 
-.container-sm {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-}
+
+
 .card{
     background-color: #101510;
+    color: #F5F5F5;
+    
 }
+
 
 
