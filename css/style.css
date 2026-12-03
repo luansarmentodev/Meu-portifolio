@@ -70,13 +70,63 @@ p {
    border: 3px solid #B5F542;
 }
 
-.container-sm {
-    display: flex;
-    justify-content: center;
-    flex-direction: column;
-}
+
+
 .card{
     background-color: #101510;
+    color: #F5F5F5;
+    
 }
+
+
+
+#contato {
+    padding: 80px 0;
+}
+
+#contato h1 {
+    color: #A3E635;
+    font-weight: bold;
+}
+
+#contato p {
+    color: #bdbdbd;
+}
+
+#contato .form-label {
+    color: white;
+}
+
+#contato .form-control {
+    background-color: #171717;
+    border: 1px solid #383838;
+    color: white;
+    padding: 12px;
+}
+
+#contato .form-control::placeholder {
+    color: #888;
+}
+
+#contato .form-control:focus {
+    border-color: #A3E635;
+    box-shadow: 0 0 0 0.2rem rgba(163, 230, 53, 0.2);
+}
+
+.btn-enviar {
+    background-color: #A3E635;
+    color: #111;
+    font-weight: bold;
+    padding: 12px;
+    border: none;
+    transition: 0.3s;
+}
+
+.btn-enviar:hover {
+    background-color: #bef264;
+    color: #111;
+}
+
+
 
 
